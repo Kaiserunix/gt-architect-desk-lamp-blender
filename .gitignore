@@ -1,0 +1,18 @@
+# Local-only handoff, intake verbatim data, and runtime artifacts (NEVER push)
+HANDOFF.md
+AGENTS.md
+work/
+state/
+drafts/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.blend[0-9]*
+*.blend@
+.blendcache/
+.env*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
